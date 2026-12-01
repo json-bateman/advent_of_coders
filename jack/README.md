@@ -109,4 +109,8 @@
 [![Day](https://badgen.net/badge/23/%E2%98%86%E2%98%86/gray)](2024/day23.go)
 [![Day](https://badgen.net/badge/24/%E2%98%86%E2%98%86/gray)](2024/day24.go)
 [![Day](https://badgen.net/badge/25/%E2%98%86%E2%98%86/gray)](2024/day25.go)
+
+## Solutions for 2026 - Go
+
+[![Day](https://badgen.net/badge/01/%E2%98%85%E2%98%85/green)](2026/day01.go)
 ### Red team leader, standing by.
