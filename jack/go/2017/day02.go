@@ -1,15 +1,15 @@
-package main
+package aoc2017
 
 import (
 	"fmt"
 	"math"
 	"strings"
 
-	u "github.com/jacktrusler/goutils"
+	u "aoc/lib"
 )
 
 func day02() {
-	input := u.FileAsString("data/2017-02-input.txt")
+	input := u.FileAsString(inputs, "data/2017-02-input.txt")
 	lines := strings.Split(strings.TrimSpace(input), "\n")
 
 	part1 := 0

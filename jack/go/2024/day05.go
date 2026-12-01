@@ -1,11 +1,12 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	"github.com/jacktrusler/goutils"
 	"math"
 	"slices"
 	"strings"
+
+	"aoc/lib"
 )
 
 func day5part1and2(input string) {
@@ -27,7 +28,7 @@ func day5part1and2(input string) {
 
 	for _, update := range updates {
 		pages := strings.Split(update, ",")
-		pagesNum := goutils.StringArrAtoI(pages)
+		pagesNum := lib.StringArrAtoI(pages)
 		correctOrder := true
 
 		for i := 0; i < len(pagesNum); {
@@ -76,7 +77,7 @@ func day5part1and2(input string) {
 }
 
 func Day5() {
-	input := goutils.FileAsString("./input/2024-05-input.txt")
+	input := lib.FileAsString(inputs, "input/2024-05-input.txt")
 	fmt.Println("----- Part 1 -----")
 	day5part1and2(input)
 }

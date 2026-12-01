@@ -1,14 +1,15 @@
-package main
+package aoc2015
 
 import (
-	"aoc2015/pkg/utils"
 	"fmt"
 	"strconv"
+
+	"aoc/lib"
 )
 
 func Day3() {
 	fmt.Println("Running day 3...")
-	fileAsString := utils.FileAsString("./data/day03.txt")
+	fileAsString := lib.FileAsString(inputs, "data/day03.txt")
 	xIndex, yIndex := 0, 0
 
 	// Part 1

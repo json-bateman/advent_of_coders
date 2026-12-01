@@ -1,11 +1,12 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	"github.com/jacktrusler/goutils"
 	"slices"
 	"strconv"
 	"strings"
+
+	"aoc/lib"
 )
 
 func convertToInt(eq string) (int, []int) {
@@ -15,7 +16,7 @@ func convertToInt(eq string) (int, []int) {
 		panic(err)
 	}
 	rhsStr := strings.Trim(e[1], " ")
-	rhs := goutils.StringArrAtoI(strings.Split(rhsStr, " "))
+	rhs := lib.StringArrAtoI(strings.Split(rhsStr, " "))
 
 	return lhs, rhs
 }
@@ -88,7 +89,7 @@ func day7part2(cE []string) {
 }
 
 func Day7() {
-	input := goutils.FileAsString("./input/2024-07-input.txt")
+	input := lib.FileAsString(inputs, "input/2024-07-input.txt")
 	calibrationEquations := strings.Split(input, "\n")
 	fmt.Println("----- Part 1 -----")
 	day7part1(calibrationEquations)

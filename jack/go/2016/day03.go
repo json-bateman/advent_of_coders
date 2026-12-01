@@ -1,12 +1,13 @@
-package main
+package aoc2016
 
 import (
-	"aoc2016/util"
 	"fmt"
 	"strings"
+
+	"aoc/lib"
 )
 
-func part1(input string) {
+func day3Part1(input string) {
 	triangles := strings.Split(input, "\n")
 	var s1, s2, s3 int
 	validTriangles := 0
@@ -19,7 +20,7 @@ func part1(input string) {
 	fmt.Println(validTriangles)
 }
 
-func part2(input string) {
+func day3Part2(input string) {
 	// make triangles into a grid
 	triangles := strings.Split(input, "\n")
 	var s1, s2, s3, s4, s5, s6, s7, s8, s9 int
@@ -47,10 +48,10 @@ func isValidTriangle(s1, s2, s3 int) bool {
 	return s1+s2 > s3 && s2+s3 > s1 && s3+s1 > s2
 }
 
-func main() {
-	input := util.FileAsString("./input.txt")
+func Day3() {
+	input := lib.FileAsString(inputs, "day03/input.txt")
 	fmt.Println("----- Part 1 -----")
-	part1(input)
+	day3Part1(input)
 	fmt.Println("----- Part 2 -----")
-	part2(input)
+	day3Part2(input)
 }

@@ -1,10 +1,11 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	u "github.com/jacktrusler/goutils"
 	"regexp"
 	"slices"
+
+	u "aoc/lib"
 )
 
 type Roboto struct {
@@ -156,7 +157,7 @@ func RTS(y, x int, robots [][]int, visited map[u.Point]bool) int {
 }
 
 func Day14() {
-	input := u.FileAsString("./input/2024-14-input.txt")
+	input := u.FileAsString(inputs, "input/2024-14-input.txt")
 	re := regexp.MustCompile(`.*?(-?\d+),(-?\d+).*?(-?\d+),(-?\d+)`)
 	matches := re.FindAllStringSubmatch(input, -1)
 

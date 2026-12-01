@@ -1,11 +1,12 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	u "github.com/jacktrusler/goutils"
 	"math"
 	"slices"
 	"strings"
+
+	u "aoc/lib"
 )
 
 type node struct {
@@ -135,7 +136,7 @@ func day16part2(maze []string) {
 }
 
 func Day16() {
-	input := u.FileAsString("./input/16-example.txt")
+	input := u.FileAsString(inputs, "input/16-example.txt")
 	maze := strings.Split(input, "\n")
 
 	fmt.Println("----- Part 1 -----")

@@ -1,13 +1,15 @@
-package main
+package aoc2026
 
 import (
 	"sort"
 	"strconv"
 	"strings"
+
+	"aoc/lib"
 )
 
 func Day01() (int, int) {
-	input := FileAsString("./input/2026-01-input.txt")
+	input := lib.FileAsString(inputs, "input/2026-01-input.txt")
 	lines := strings.Split(input, "\n")
 
 	m := make(map[string]int)

@@ -1,10 +1,11 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	u "github.com/jacktrusler/goutils"
 	"slices"
 	"strings"
+
+	u "aoc/lib"
 )
 
 var (
@@ -212,7 +213,7 @@ func day12part2() {
 }
 
 func Day12() {
-	input := u.FileAsString("./input/2024-12-input.txt")
+	input := u.FileAsString(inputs, "input/2024-12-input.txt")
 	garden = strings.Split(input, "\n")
 	fmt.Println("----- Part 1 -----")
 	day12part1()

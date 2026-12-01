@@ -1,10 +1,12 @@
-package main
+package aoc2023
 
 import (
 	"fmt"
 	"regexp"
 	"strconv"
 	"strings"
+
+	"aoc/lib"
 )
 
 /*
@@ -56,7 +58,7 @@ func theOneSeed(currentSeed int, seeds []int) bool {
 }
 
 func Day5() {
-	fileAsString := FileAsString("./data/day05.txt")
+	fileAsString := lib.FileAsString(inputs, "data/day05.txt")
 	lines := strings.Split(fileAsString, "\n\n")
 
 	numRegex := regexp.MustCompile("\\d+")
@@ -105,11 +107,11 @@ func Day5() {
 
 		seedFound = theOneSeed(seedToSoil, almanac["seeds"])
 		if seedFound {
-			break;
+			break
 		}
 		location++
 	}
 	fmt.Println("----- Day 5 -----")
-	fmt.Println(FindMin(allSeedLocations))
+	fmt.Println(lib.FindMin(allSeedLocations))
 	fmt.Println(location)
 }

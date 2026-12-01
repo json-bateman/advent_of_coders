@@ -1,14 +1,16 @@
-package main
+package aoc2015
 
 import (
-	"aoc2015/pkg/utils"
 	"fmt"
 	"strings"
+
+	"aoc/2015/pkg/utils"
+	"aoc/lib"
 )
 
 func Day2() {
 	fmt.Println("Running day 2...")
-	fileAsString := utils.FileAsString("./data/day02.txt")
+	fileAsString := lib.FileAsString(inputs, "data/day02.txt")
 	presents := strings.Split(fileAsString, "\n")
 
 	totalPaper := 0

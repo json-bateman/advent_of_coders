@@ -1,10 +1,12 @@
-package main
+package aoc2023
 
 import (
 	"fmt"
 	"log"
 	"strconv"
 	"strings"
+
+	"aoc/lib"
 )
 
 func determineSum(s []string) int {
@@ -36,7 +38,7 @@ func determineSum(s []string) int {
 }
 
 func Day1() {
-	fileAsString := FileAsString("./data/day01.txt")
+	fileAsString := lib.FileAsString(inputs, "data/day01.txt")
 	stringArrP1 := strings.Split(fileAsString, "\n")
 
 	// Part 1

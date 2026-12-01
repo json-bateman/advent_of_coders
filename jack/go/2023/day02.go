@@ -1,10 +1,12 @@
-package main
+package aoc2023
 
 import (
 	"fmt"
 	"regexp"
 	"strconv"
 	"strings"
+
+	"aoc/lib"
 )
 
 const Max_Red = 12
@@ -39,7 +41,7 @@ func checkMax(s []string, rxp *regexp.Regexp, maxVal int) int {
 }
 
 func Day2() {
-	fileAsString := FileAsString("./data/day02.txt")
+	fileAsString := lib.FileAsString(inputs, "data/day02.txt")
 	allGames := strings.Split(fileAsString, "\n")
 
 	idTotal := 0

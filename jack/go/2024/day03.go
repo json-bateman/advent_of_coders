@@ -1,8 +1,9 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	"github.com/jacktrusler/goutils"
+
+	"aoc/lib"
 )
 
 func processMulString(input string) int {
@@ -90,7 +91,7 @@ func day3part2(input string) {
 }
 
 func Day3() {
-	input := goutils.FileAsString("./input/2024-03-input.txt")
+	input := lib.FileAsString(inputs, "input/2024-03-input.txt")
 	fmt.Println("----- Part 1 -----")
 	day3part1(input)
 	fmt.Println("----- Part 2 -----")

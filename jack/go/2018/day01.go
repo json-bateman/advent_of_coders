@@ -1,8 +1,8 @@
-package main
+package aoc2018
 
 import (
 	"bufio"
-	"os"
+	"io"
 	"strconv"
 )
 
@@ -29,7 +29,7 @@ func Day01(input []byte) int {
 }
 
 // Standard library is faster than switching on raw bytes... Crazy
-func Day01AtoI(file *os.File) int {
+func Day01AtoI(file io.Reader) int {
 	scanner := bufio.NewScanner(file)
 	sum := 0
 	for scanner.Scan() {
@@ -39,7 +39,7 @@ func Day01AtoI(file *os.File) int {
 	return sum
 }
 
-func Day01AtoIPart2(file *os.File) int {
+func Day01AtoIPart2(file io.Reader) int {
 	scanner := bufio.NewScanner(file)
 	var changes []int
 	for scanner.Scan() {

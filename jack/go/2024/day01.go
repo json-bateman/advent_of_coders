@@ -1,12 +1,13 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	"github.com/jacktrusler/goutils"
 	"math"
 	"slices"
 	"strconv"
 	"strings"
+
+	"aoc/lib"
 )
 
 type Occurances map[int]int
@@ -56,6 +57,6 @@ func part1and2(input string) {
 }
 
 func Day1() {
-	input := goutils.FileAsString("./input/2024-01-input.txt")
+	input := lib.FileAsString(inputs, "input/2024-01-input.txt")
 	part1and2(input)
 }

@@ -1,9 +1,10 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	"github.com/jacktrusler/goutils"
 	"strings"
+
+	"aoc/lib"
 )
 
 // 2333133121414131402
@@ -11,7 +12,7 @@ import (
 func createDiskMap(input string) []int {
 	blocks := []int{}
 	nums := strings.Split(input, "")
-	diskMap := goutils.StringArrAtoI(nums)
+	diskMap := lib.StringArrAtoI(nums)
 
 	var counter int
 	for i := 0; i < len(diskMap); i += 2 {
@@ -117,7 +118,7 @@ func day9part2(input string) {
 }
 
 func Day9() {
-	input := goutils.FileAsString("./input/2024-09-input.txt")
+	input := lib.FileAsString(inputs, "input/2024-09-input.txt")
 	fmt.Println("----- Part 1 -----")
 	day9part1(input)
 	fmt.Println("----- Part 2 -----")

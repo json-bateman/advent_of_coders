@@ -1,12 +1,13 @@
-package main
+package aoc2016
 
 import (
-	"aoc2016/util"
 	"fmt"
 	"strings"
+
+	"aoc/lib"
 )
 
-func part1(input string) {
+func day2Part1(input string) {
 	keypad := [][3]int{
 		{1, 2, 3},
 		{4, 5, 6},
@@ -46,7 +47,7 @@ func part1(input string) {
 
 }
 
-func part2(input string) {
+func day2Part2(input string) {
 	// pad empty spaces with zeros
 	keypad := [5][5]int{
 		{0, 0, 1, 0, 0},
@@ -90,10 +91,10 @@ func part2(input string) {
 
 }
 
-func main() {
-	input := util.FileAsString("./input.txt")
+func Day2() {
+	input := lib.FileAsString(inputs, "day02/input.txt")
 	fmt.Println("----- Part 1 -----")
-	part1(input)
+	day2Part1(input)
 	fmt.Println("----- Part 2 -----")
-	part2(input)
+	day2Part2(input)
 }

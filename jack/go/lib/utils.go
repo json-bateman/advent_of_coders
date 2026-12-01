@@ -2,9 +2,9 @@ package lib
 
 import (
 	"fmt"
+	"io/fs"
 	"log"
 	"math"
-	"os"
 	"strconv"
 	"strings"
 )
@@ -38,27 +38,18 @@ func MakeNegativeOneGrid(colsX, rowsY int) [][]int {
 	return grid
 }
 
-func FileAsString(file string) string {
-	content, err := os.ReadFile(file)
+// Reads from a year's embedded inputs, so days run the same no matter where the program is started
+func FileAsString(fsys fs.FS, file string) string {
+	content, err := fs.ReadFile(fsys, file)
 	if err != nil {
 		log.Fatal(err)
 	}
 
-	fileAsString := string(content)
-	fileAsString = strings.TrimSuffix(fileAsString, "\n")
-	return fileAsString
+	return strings.TrimSuffix(string(content), "\n")
 }
 
-func SplitFileOnNewLines(file string) []string {
-	content, err := os.ReadFile(file)
-	if err != nil {
-		log.Fatal(err)
-	}
-
-	fileAsString := string(content)
-	fileAsString = strings.TrimSuffix(fileAsString, "\n")
-	strArr := strings.Split(fileAsString, "\n")
-	return strArr
+func SplitFileOnNewLines(fsys fs.FS, file string) []string {
+	return strings.Split(FileAsString(fsys, file), "\n")
 }
 
 func StringArrAtoI(arr []string) []int {
@@ -218,4 +209,20 @@ func Abs(a int) int {
 		return -a
 	}
 	return a
+}
+
+func FindMin(slice []int) int {
+	if len(slice) == 0 {
+		return 0
+	}
+
+	min := slice[0]
+
+	for _, value := range slice {
+		if value < min {
+			min = value
+		}
+	}
+
+	return min
 }

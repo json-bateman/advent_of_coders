@@ -1,11 +1,12 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	"github.com/jacktrusler/goutils"
-	u "github.com/jacktrusler/goutils"
 	"math"
 	"strings"
+
+	"aoc/lib"
+	u "aoc/lib"
 )
 
 var (
@@ -94,7 +95,7 @@ func day8part2() {
 }
 
 func Day8() {
-	input := goutils.FileAsString("./input/2024-08-input.txt")
+	input := lib.FileAsString(inputs, "input/2024-08-input.txt")
 	city = strings.Split(input, "\n")
 	fmt.Println("----- Part 1 -----")
 	day8part1()

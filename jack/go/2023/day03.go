@@ -1,9 +1,11 @@
-package main
+package aoc2023
 
 import (
 	"fmt"
 	"strconv"
 	"strings"
+
+	"aoc/lib"
 )
 
 func surroundedSymbol(arr [][]rune, col int, row int) bool {
@@ -31,7 +33,7 @@ func surroundedGear(arr [][]rune, col int, row int) (int, int) {
 }
 
 func Day3() {
-	fileAsString := FileAsString("./data/day03.txt")
+	fileAsString := lib.FileAsString(inputs, "data/day03.txt")
 	lines := strings.Split(fileAsString, "\n")
 
 	var linesToRunes [][]rune

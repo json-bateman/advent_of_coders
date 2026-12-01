@@ -1,4 +1,4 @@
-package main
+package aoc2019
 
 import (
 	"fmt"
@@ -17,11 +17,11 @@ func Day4() {
 			num2 := temp % 10
 			temp /= 10
 			num1 := temp % 10
-			if (num2 < num1) {
-				break;
+			if num2 < num1 {
+				break
 			}
-			if (num2 == num1) {
-			  matches++	
+			if num2 == num1 {
+				matches++
 			}
 		}
 		if temp == 0 && matches > 0 {
@@ -29,7 +29,7 @@ func Day4() {
 		}
 	}
 	fmt.Println("Part 1: ", len(totalPwords))
-	
+
 	newPwords := 0
 	for _, pword := range totalPwords {
 		numberMap := make(map[int]int)
@@ -40,7 +40,7 @@ func Day4() {
 			temp /= 10
 		}
 		for _, value := range numberMap {
-			if (value == 2) {
+			if value == 2 {
 				newPwords++
 				break
 			}

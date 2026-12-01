@@ -1,10 +1,11 @@
-package main
+package aoc2016
 
 import (
-	"aoc2016/util"
 	"fmt"
 	"math"
 	"strings"
+
+	"aoc/lib"
 )
 
 func newDirection(i int, turn string) (int, string) {
@@ -36,8 +37,8 @@ func checkCache(cache map[string]bool, part2 *string, amt, x, y int) {
 	}
 }
 
-func main() {
-	str := util.FileAsString("./input.txt")
+func Day1() {
+	str := lib.FileAsString(inputs, "day01/input.txt")
 	dirs := strings.Split(str, ", ")
 
 	// Current direction

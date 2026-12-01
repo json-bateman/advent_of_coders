@@ -1,9 +1,10 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	"github.com/jacktrusler/goutils"
 	"strings"
+
+	"aoc/lib"
 )
 
 var (
@@ -142,7 +143,7 @@ func day4part2() {
 }
 
 func Day4() {
-	input := goutils.FileAsString("./input/2024-04-input.txt")
+	input := lib.FileAsString(inputs, "input/2024-04-input.txt")
 	makeSusSearch(input)
 	fmt.Println("----- Part 1 -----")
 	day4part1()

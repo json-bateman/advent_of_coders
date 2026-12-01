@@ -1,14 +1,16 @@
-package main
+package aoc2023
 
 import (
 	"fmt"
 	"math"
 	"regexp"
 	"strings"
+
+	"aoc/lib"
 )
 
 func Day4() {
-	fileAsString := FileAsString("./data/day04.txt")
+	fileAsString := lib.FileAsString(inputs, "data/day04.txt")
 
 	re, _ := regexp.Compile(`^Card\s*\d+:\s*`)
 	numbersOnly := re.ReplaceAllString(fileAsString, "")

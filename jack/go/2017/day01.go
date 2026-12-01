@@ -1,12 +1,13 @@
-package main
+package aoc2017
 
 import (
 	"fmt"
-	u "github.com/jacktrusler/goutils"
+
+	u "aoc/lib"
 )
 
 func day01() {
-	input := u.FileAsString("data/2017-01-input.txt")
+	input := u.FileAsString(inputs, "data/2017-01-input.txt")
 	length := len(input)
 	sum := 0
 

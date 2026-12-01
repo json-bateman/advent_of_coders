@@ -1,9 +1,10 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	u "github.com/jacktrusler/goutils"
 	"strings"
+
+	u "aoc/lib"
 )
 
 // maps N,E,S,W with any 4 runes
@@ -101,7 +102,7 @@ func day15part2(warehouse [][]byte, dirs string) {
 }
 
 func Day15() {
-	input := u.FileAsString("./input/2024-15-input.txt")
+	input := u.FileAsString(inputs, "input/2024-15-input.txt")
 	both := strings.Split(input, "\n\n")
 	warehouse := strings.Split(both[0], "\n")
 	var w [][]byte

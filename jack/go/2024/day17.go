@@ -1,4 +1,4 @@
-package main
+package aoc2024
 
 /**
  * Definition for a binary tree node.

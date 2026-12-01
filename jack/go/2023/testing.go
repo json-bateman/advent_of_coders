@@ -1,4 +1,4 @@
-package main
+package aoc2023
 
 import "fmt"
 

@@ -1,10 +1,11 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	"github.com/jacktrusler/goutils"
 	"strconv"
 	"strings"
+
+	"aoc/lib"
 )
 
 func numberedReports(stringReports []string) [][]int {
@@ -95,7 +96,7 @@ reports:
 }
 
 func Day2() {
-	input := goutils.FileAsString("./input/2024-02-input.txt")
+	input := lib.FileAsString(inputs, "input/2024-02-input.txt")
 	fmt.Println("----- Part 1 -----")
 	day2part1(input)
 	fmt.Println("----- Part 2 -----")

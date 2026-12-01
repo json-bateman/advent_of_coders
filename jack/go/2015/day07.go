@@ -1,11 +1,13 @@
-package main
+package aoc2015
 
 import (
-	"aoc2015/pkg/utils"
 	"fmt"
 	"log"
 	"strconv"
 	"strings"
+
+	"aoc/2015/pkg/utils"
+	"aoc/lib"
 )
 
 // create 2 maps, wire map with values, and if the operation has completed
@@ -173,7 +175,7 @@ func containsFalse() bool {
 func Day7() {
 	fmt.Println("Running day 7...")
 	// --- Part 1 ---
-	fileAsString := utils.FileAsString("./data/day07.txt")
+	fileAsString := lib.FileAsString(inputs, "data/day07.txt")
 	stringArr := strings.Split(fileAsString, "\n")
 
 	for i := range stringArr {

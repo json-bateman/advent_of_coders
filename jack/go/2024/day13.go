@@ -1,9 +1,10 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	u "github.com/jacktrusler/goutils"
 	"regexp"
+
+	u "aoc/lib"
 )
 
 func day13part1(theClaaawww [][]string) {
@@ -62,7 +63,7 @@ func day13part2(theClaaawww [][]string) {
 }
 
 func Day13() {
-	input := u.FileAsString("./input/2024-13-input.txt")
+	input := u.FileAsString(inputs, "input/2024-13-input.txt")
 	re := regexp.MustCompile(`A: X\+(\d+), Y\+(\d+)\n.+?X\+(\d+), Y\+(\d+)\n.+?X=(\d+), Y=(\d+)`)
 	matches := re.FindAllStringSubmatch(input, -1)
 	newM := [][]string{}

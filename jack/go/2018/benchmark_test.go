@@ -1,12 +1,11 @@
-package main
+package aoc2018
 
 import (
-	"os"
 	"testing"
 )
 
 func BenchmarkDay01(b *testing.B) {
-	input, err := os.ReadFile("./input/2018-01-input.txt")
+	input, err := inputs.ReadFile("input/2018-01-input.txt")
 	if err != nil {
 		return
 	}
@@ -15,7 +14,7 @@ func BenchmarkDay01(b *testing.B) {
 	}
 }
 func BenchmarkDay01AtoI(b *testing.B) {
-	f, _ := os.Open("./input/2018-01-input.txt")
+	f, _ := inputs.Open("input/2018-01-input.txt")
 	defer f.Close()
 	for b.Loop() {
 		Day01AtoI(f)

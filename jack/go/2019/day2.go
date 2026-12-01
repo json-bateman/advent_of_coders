@@ -1,14 +1,16 @@
-package main
+package aoc2019
 
 import (
 	"fmt"
 	"log"
 	"strconv"
 	"strings"
+
+	"aoc/lib"
 )
 
 func Day2() {
-	fileAsString := FileAsString("day2.txt")
+	fileAsString := lib.FileAsString(inputs, "day2.txt")
 	fileAsString = (strings.TrimSuffix)(fileAsString, "\n")
 	var lines []string = strings.Split(fileAsString, ",")
 	var nums []int

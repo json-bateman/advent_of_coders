@@ -1,12 +1,13 @@
-package main
+package aoc2019
 
 import (
 	"fmt"
 	"log"
 	"math"
-	"os"
 	"strconv"
 	"strings"
+
+	"aoc/lib"
 )
 
 func calculateFuel(mass int) int {
@@ -18,12 +19,7 @@ func calculateFuel(mass int) int {
 }
 
 func Day1() {
-	content, err := os.ReadFile("day1.txt")
-	if err != nil {
-		log.Fatal(err)
-	}
-
-	fileAsString := string(content)
+	fileAsString := lib.FileAsString(inputs, "day1.txt")
 	var lines []string = strings.Split(fileAsString, "\n")
 	var massArr []int
 	for i := 0; i < len(lines); i++ {

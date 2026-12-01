@@ -1,4 +1,4 @@
-package main
+package aoc2024
 
 import (
 	"testing"
@@ -8,6 +8,6 @@ import (
 // go test -vet=off -bench=. .
 func BenchmarkPerformance(b *testing.B) {
 	for i := 0; i < b.N; i++ {
-		main()
+		Day16()
 	}
 }

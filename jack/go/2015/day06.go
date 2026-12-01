@@ -1,10 +1,11 @@
-package main
+package aoc2015
 
 import (
-	"aoc2015/pkg/utils"
 	"fmt"
 	"regexp"
 	"strings"
+
+	"aoc/lib"
 )
 
 func makeLightArray() [][]int {
@@ -17,7 +18,7 @@ func makeLightArray() [][]int {
 
 func Day6() {
 	fmt.Println("Running day 6...")
-	fileAsString := utils.FileAsString("./data/day06.txt")
+	fileAsString := lib.FileAsString(inputs, "data/day06.txt")
 	stringArr := strings.Split(fileAsString, "\n")
 
 	//-------- part 1 --------

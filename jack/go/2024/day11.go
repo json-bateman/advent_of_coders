@@ -1,10 +1,11 @@
-package main
+package aoc2024
 
 import (
 	"fmt"
-	u "github.com/jacktrusler/goutils"
 	"strconv"
 	"strings"
+
+	u "aoc/lib"
 )
 
 func applyRulesLinkedList(head *u.Node) *u.Node {
@@ -121,7 +122,7 @@ func day11part1and2(input string, blinks int) {
 }
 
 func Day11() {
-	input := u.FileAsString("./input/2024-11-input.txt")
+	input := u.FileAsString(inputs, "input/2024-11-input.txt")
 	fmt.Println("----- Part 1 -----")
 	day11part1and2(input, 25)
 	fmt.Println("----- Part 2 -----")

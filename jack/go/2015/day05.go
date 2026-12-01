@@ -1,16 +1,17 @@
-package main
+package aoc2015
 
 import (
-	"aoc2015/pkg/utils"
 	"fmt"
 	"strings"
+
+	"aoc/lib"
 
 	"github.com/dlclark/regexp2"
 )
 
 func Day5() {
 	fmt.Println("Running day 5...")
-	fileAsString := utils.FileAsString("./data/day05.txt")
+	fileAsString := lib.FileAsString(inputs, "data/day05.txt")
 	stringArr := strings.Split(fileAsString, "\n")
 
 	// use the regexp2 library because Go standard lib uses

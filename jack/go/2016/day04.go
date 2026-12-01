@@ -1,7 +1,6 @@
-package main
+package aoc2016
 
 import (
-	"aoc2016/util"
 	"bufio"
 	"fmt"
 	"os"
@@ -9,6 +8,8 @@ import (
 	"sort"
 	"strconv"
 	"strings"
+
+	"aoc/lib"
 )
 
 func getInfo(lastEl string) (string, string) {
@@ -31,7 +32,7 @@ func getInfo(lastEl string) (string, string) {
 
 }
 
-func part1(input string) {
+func day4Part1(input string) {
 	rooms := strings.Split(input, "\n")
 
 	validRooms := make([]int, 0)
@@ -104,7 +105,7 @@ roomLoop:
 	fmt.Println(total)
 }
 
-func part2(input string) {
+func day4Part2(input string) {
 	type cypher struct {
 		id     string
 		output string
@@ -143,8 +144,8 @@ func part2(input string) {
 	}
 
 	// output to file for fun
-	filename := "cyphers.txt"
-	file, err := os.Create("cyphers.txt")
+	filename := "./day04/cyphers.txt"
+	file, err := os.Create("./day04/cyphers.txt")
 	if err != nil {
 		fmt.Println("Error creating file:", err)
 		return
@@ -176,10 +177,10 @@ func part2(input string) {
 	fmt.Printf("All cyphers written to file %s successfully!", filename)
 }
 
-func main() {
-	input := util.FileAsString("./input.txt")
+func Day4() {
+	input := lib.FileAsString(inputs, "day04/input.txt")
 	fmt.Println("----- Part 1 -----")
-	part1(input)
+	day4Part1(input)
 	fmt.Println("----- Part 2 -----")
-	part2(input)
+	day4Part2(input)
 }

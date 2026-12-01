@@ -1,5 +1,5 @@
-module aoc2015
+module aoc
 
-go 1.21.0
+go 1.27.3
 
 require github.com/dlclark/regexp2 v1.11.0

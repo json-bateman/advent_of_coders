@@ -1,19 +1,20 @@
-package main
+package aoc2015
 
 import (
-	"aoc2015/pkg/utils"
 	"fmt"
 	"sort"
 	"strings"
+
+	"aoc/lib"
 )
 
 func Day9() {
 	fmt.Println("Running day 9...")
-	ans1 := day9Part1(utils.ReadFile("./data/day09.txt"))
+	ans1 := day9Part1(lib.FileAsString(inputs, "data/day09.txt"))
 	fmt.Println("--- Part 1 ---")
 	fmt.Println(ans1)
 
-	ans2 := day9Part2(utils.ReadFile("./data/day09.txt"))
+	ans2 := day9Part2(lib.FileAsString(inputs, "data/day09.txt"))
 	fmt.Println("--- Part 2 ---")
 	fmt.Println(ans2)
 }
