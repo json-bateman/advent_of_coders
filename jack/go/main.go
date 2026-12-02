@@ -7,5 +7,5 @@ import (
 )
 
 func main() {
-	fmt.Println(aoc2026.Day01())
+	fmt.Println(aoc2026.Day02Part2())
 }
