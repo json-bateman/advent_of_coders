@@ -113,4 +113,6 @@
 ## Solutions for 2026 - Go
 
 [![Day](https://badgen.net/badge/01/%E2%98%85%E2%98%85/green)](2026/day01.go)
+[![Day](https://badgen.net/badge/01/%E2%98%85%E2%98%85/green)](2026/day02.go)
+[![Day](https://badgen.net/badge/01/%E2%98%85%E2%98%85/green)](2026/day03.go)
 ### Red team leader, standing by.
